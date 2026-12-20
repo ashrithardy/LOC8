@@ -1,0 +1,269 @@
+{
+  "theme_strategy": {
+    "default_mode": "light",
+    "mode_support": "light and dark with next-themes toggle",
+    "rationale": "For campus wayfinding and mobile navigation in bright outdoor / indoor lighting across campus, an ultra-crisp, high-contrast light theme with rich emerald and amber accents provides instant readability under sunlight and glare. A refined dark mode supports evening labs and low-light battery saving."
+  },
+  "brand": {
+    "name": "LOC8",
+    "tagline": "Campus Navigation & Facility Wayfinder",
+    "institution": "Gokaraju Lailavathi Engineering College (GLEC)",
+    "aesthetic_archetype": "Architectural Wayfinding & Precision Transit",
+    "personality": "Direct, tactile, ultra-legible, efficient, authoritative"
+  },
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#047857",
+          "error": "#B91C1C",
+          "success": "#047857"
+        }
+      },
+      {
+        "name": "page_dark",
+        "kind": "solid",
+        "bg": "#090D16",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#34D399",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "link": "#047857",
+          "error": "#B91C1C",
+          "success": "#047857"
+        }
+      },
+      {
+        "name": "panel_dark",
+        "kind": "solid",
+        "bg": "#111827",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#34D399",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "hero",
+        "kind": "image",
+        "contrast_against": "#0F172A",
+        "guarantee": "scrim: linear-gradient(180deg, rgba(15,23,42,0.88) 0%, rgba(15,23,42,0.72) 60%, rgba(15,23,42,0.95) 100%)",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "link": "#6EE7B7",
+          "error": "#FCA5A5",
+          "success": "#6EE7B7"
+        }
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#6EE7B7",
+          "error": "#FCA5A5",
+          "success": "#6EE7B7"
+        }
+      },
+      {
+        "name": "card_elevated",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "chip_active",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#ECFDF5",
+        "on_bg_muted": "#A7F3D0"
+      },
+      {
+        "name": "chip_inactive",
+        "kind": "solid",
+        "bg": "#F1F5F9",
+        "on_bg": "#334155",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "badge_classroom",
+        "kind": "solid",
+        "bg": "#EFF6FF",
+        "on_bg": "#1E40AF",
+        "on_bg_muted": "#3B82F6"
+      },
+      {
+        "name": "badge_lab",
+        "kind": "solid",
+        "bg": "#ECFDF5",
+        "on_bg": "#065F46",
+        "on_bg_muted": "#059669"
+      },
+      {
+        "name": "badge_admin",
+        "kind": "solid",
+        "bg": "#FEF3C7",
+        "on_bg": "#92400E",
+        "on_bg_muted": "#B45309"
+      },
+      {
+        "name": "badge_others",
+        "kind": "solid",
+        "bg": "#F3E8FF",
+        "on_bg": "#6B21A8",
+        "on_bg_muted": "#9333EA"
+      }
+    ],
+    "accent": "#059669",
+    "on_accent": "#FFFFFF",
+    "accent_warm": "#D97706",
+    "on_accent_warm": "#FFFFFF"
+  },
+  "typography": {
+    "font_family_heading": "Outfit, sans-serif",
+    "font_family_body": "DM Sans, sans-serif",
+    "font_family_mono": "IBM Plex Mono, monospace",
+    "scale_px": {
+      "display": 52,
+      "h1": 40,
+      "h2": 28,
+      "h3": 20,
+      "body": 16,
+      "caption": 14
+    },
+    "letter_spacing": {
+      "display": "tracking-tight",
+      "headings": "tracking-tight",
+      "labels": "tracking-widest uppercase",
+      "body": "tracking-normal"
+    }
+  },
+  "entry_surfaces": {
+    "/": "split hero with campus navigation backdrop, searchbar CTA, and category quick-launch cards",
+    "/search": "sticky search header with dynamic block/floor/year filter chips and live room grid",
+    "/admin": "branded PIN security gate panel centered with numeric keypad and access badge",
+    "/qr": "printable QR signage studio with campus preset selector and high-res vector preview"
+  },
+  "image_urls": [
+    {
+      "category": "hero_background",
+      "image_url": "https://images.pexels.com/photos/20396530/pexels-photo-20396530.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Contemporary architectural design of modern educational building exterior with glass and structured pathways",
+      "usage": "Used in Home / Splash hero backdrop with high-contrast darkening scrim"
+    },
+    {
+      "category": "campus_structure",
+      "image_url": "https://images.pexels.com/photos/33865563/pexels-photo-33865563.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Contemporary stone and glass college building surrounded by campus grounds",
+      "usage": "Used in campus info sheet / block overview cards"
+    },
+    {
+      "category": "classroom_lecture_hall",
+      "image_url": "https://images.unsplash.com/photo-1541829070764-84a7d30dd3f3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NjV8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwY2xhc3Nyb29tJTIwbGFib3JhdG9yeSUyMHN0dWR5fGVufDB8fHx8MTc5NzUwMzI3NXww&ixlib=rb-4.1.0&q=85",
+      "description": "Rows of wooden desks and chairs in a university lecture hall",
+      "usage": "Used in Classroom category card preview and detail dialog"
+    },
+    {
+      "category": "laboratory_science",
+      "image_url": "https://images.pexels.com/photos/6208709/pexels-photo-6208709.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "University students in modern science laboratory conducting physics and computer experiments",
+      "usage": "Used in Laboratories category visual card"
+    }
+  ],
+  "layout_and_navigation": {
+    "header": {
+      "type": "Glassmorphism sticky top navbar (h-16)",
+      "contents": "Brand mark (LOC8 + GLEC badge), Quick search trigger, QR generator link, Admin portal access button, Light/Dark theme toggle",
+      "mobile_treatment": "Compact icon bar with quick search and mobile sheet menu"
+    },
+    "bottom_bar_mobile": {
+      "type": "Fixed bottom thumb bar on mobile viewports (<768px)",
+      "items": [
+        {"label": "Home", "icon": "Home", "route": "/"},
+        {"label": "Explore", "icon": "Compass", "route": "/search"},
+        {"label": "QR Code", "icon": "QrCode", "route": "/qr"},
+        {"label": "Admin", "icon": "ShieldCheck", "route": "/admin"}
+      ]
+    },
+    "page_structure": {
+      "home": "Hero with instant search + 4 Category cards (Classrooms, Labs, Admin Offices, Others) + Quick Jump By Block (Block 1 vs Block 2) + Interactive Campus Map preview + Emergency/Helpdesk info",
+      "search": "Sticky search input + Multi-dimensional filter chips (Block: All/1/2; Floor: All/0/1/2/3/4; Year: All/1/2/3/4; Category: All/Classroom/Lab/Admin/Other) + Active filters bar + Room Card Grid / List toggle + Room Detail Drawer",
+      "qr_generator": "Interactive QR Generator with customizable target URL (preset for Campus Entrance, Block 1, Block 2, Canteen, Admin), Printable signage preview card (with college title, scan instructions, and high-contrast QR), Print / Download PNG buttons",
+      "admin": "PIN/Password lock screen -> Upon unlocking: Live CRUD table with search/filter, Add Room Modal, Edit Room Modal, Bulk Seed/Reset button, Quick Stats (Total Rooms, Lab count, Classroom count, Admin points)"
+    }
+  },
+  "component_guidelines": {
+    "room_card": {
+      "visual": "Crisp border, category accent pill (emerald for Lab, blue for Class, amber for Admin, purple for Others), prominent room number in IBM Plex Mono (e.g. #204, B1-102), floor & block badges, quick copy/share button, tap opens detailed wayfinding drawer with directions breakdown.",
+      "states": "Hover lift with subtle shadow, active scale effect, keyboard accessible."
+    },
+    "filter_chips": {
+      "visual": "Horizontal scrollable pill list with visual count indicators. Selected chip in deep emerald (#064E3B) with high contrast text.",
+      "keyboard": "Arrow navigation, Enter/Space toggle, clear-all button."
+    },
+    "qr_signage_card": {
+      "visual": "Physical signage preview with realistic print frame, Gokaraju Lailavathi Engineering College header, bold 'SCAN TO LOCATE ROOMS & LABS' typography, high-density QR code, and subtle floor/block placeholder.",
+      "print_css": "@media print optimization to print clean A4/A5 signage posters directly from the browser."
+    },
+    "admin_modal": {
+      "visual": "Shadcn Dialog on @base-ui/react with category select, block number, floor selector, year assignment, and description notes."
+    }
+  },
+  "motion_and_interactions": {
+    "framework": "motion/react (bundled)",
+    "effects": [
+      {
+        "name": "Staggered Room Entrance",
+        "description": "Stagger cards by 0.04s fade-in with slide-up 12px for responsive listing feel."
+      },
+      {
+        "name": "Filter Tab Smooth Switch",
+        "description": "LayoutId animation on active filter pill for smooth sliding indicator."
+      },
+      {
+        "name": "Search Pulse Indicator",
+        "description": "Subtle border glow on active search bar when focused."
+      }
+    ]
+  },
+  "accessibility": {
+    "touch_targets": "All interactive elements >= 44px min height/width on mobile.",
+    "color_contrast": "All text tokens strictly maintain >= 4.5:1 against respective surface backgrounds.",
+    "aria_labels": "All filter chips, search clear buttons, dialog triggers, and QR print actions have explicit aria-label and role attributes.",
+    "keyboard_nav": "Full keyboard navigation on room lists, modals, and search inputs with visible high-contrast ring-2 focus states."
+  },
+  "offline_and_fallback_resilience": {
+    "offline_behavior": "If backend is disconnected or offline, fallback to comprehensive client-side mock dataset (24+ realistic GLEC rooms, labs, and offices) so the entire navigation, search, filtering, and QR generation continues to work flawlessly without showing a broken blank page."
+  },
+  "instructions_to_main_agent": [
+    "1. Setup font imports in `frontend/src/index.css`: import `@fontsource-variable/outfit` (headings) and `@fontsource-variable/dm-sans` (body) and `@fontsource/ibm-plex-mono` (room numbers and codes).",
+    "2. Implement backend FastAPI endpoints in `backend/server.py` or `backend/routers/rooms.py` for `/api/rooms` (GET, POST, PUT, DELETE) and `/api/admin/verify-pin` with a default PIN (e.g. '1234' or 'glec2026').",
+    "3. Seed realistic campus rooms for Gokaraju Lailavathi Engineering College (GLEC) across Block 1 and Block 2, Floors 0 (Ground) to 4, covering Year 1-4 classrooms, CSE/ECE/AI labs, Exam Branch, Principal Office, HOD cabins, Library, Seminar Hall, and Canteen.",
+    "4. Ensure graceful degradation: if `/api/rooms` fetch fails, seamlessly fall back to local seed data so static/preview deployments are 100% functional.",
+    "5. Build the 4 core routes in `frontend/src/App.tsx`: `/` (Home/Splash with instant category launch), `/search` (Search & Filter Directory), `/qr` (QR Generator & Signage Creator), `/admin` (PIN-protected Admin Room Management).",
+    "6. Include printable QR code functionality using an SVG/Canvas QR library (such as `qrcode.react` or standard SVG matrix) with high-res printable poster template for campus pin-ups.",
+    "7. Include all `data-testid` attributes on search inputs, filter chips, room cards, admin login form, and modal actions for Playwright tests."
+  ]
+}
